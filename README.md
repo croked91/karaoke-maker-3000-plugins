@@ -1,7 +1,8 @@
 # Karaoke Maker 3000 — Codex plugin
 
-Create karaoke MP4 videos from an MP3, then check or continue the same project.
-Includes preparation, creation, status, resume and setup skills plus the hosted MCP server.
+[Karaoke Maker 3000](https://karaokemaker3000.art/) is a web app that turns an MP3 or a YouTube link into a karaoke video. It removes lead vocals, syncs the lyrics to the music, and exports an MP4 with syllable highlighting.
+
+This official Codex plugin connects to the web app through MCP. You can start a karaoke project from an MP3, check its progress, and continue working on it in Codex.
 
 ## Install in Codex
 
