@@ -2,7 +2,7 @@
 
 [Karaoke Maker 3000](https://karaokemaker3000.art/) is a web app that turns an MP3 or a YouTube link into a karaoke video. It removes lead vocals, syncs the lyrics to the music, and exports an MP4 with syllable highlighting.
 
-This official Codex plugin connects to the web app through MCP. You can start a karaoke project from an MP3, check its progress, and continue working on it in Codex.
+This official Codex plugin connects to the web app through MCP. Start a free draft with an MP3 or one public YouTube video up to ten minutes long that you are authorized to use. A third-party service imports the YouTube audio. Review the price, choose a background, edit the lyrics and follow the same project to the finished MP4 in Codex.
 
 ## Install in Codex
 
@@ -13,15 +13,15 @@ codex plugin add karaoke-maker-3000@karaoke
 
 Complete browser sign-in for the bundled connection with your existing Karaoke
 Maker account when prompted, then start a new chat. If Codex Desktop has not loaded
-the new skills or tools, fully quit and reopen the app. Example:
+the new skills or tools, fully quit and reopen the app. Try a request like this.
 
 > Create karaoke from this MP3 with a snowy forest background and blue accents.
 
 The plugin includes its MCP connection. Do not add a duplicate standalone MCP server.
-Installation and account connection do not start paid processing: the service returns
-the current quote and requires your confirmation before creation starts.
+Installation and sign-in are free. The service shows the current quote and
+requires your confirmation before creation starts.
 
-Already configured this marketplace? Open the plugin using:
+If this marketplace is already configured, open the plugin with
 `codex://plugins/install/karaoke-maker-3000?marketplace=karaoke`.
 
 ## Links

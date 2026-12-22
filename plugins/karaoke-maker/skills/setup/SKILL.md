@@ -70,5 +70,15 @@ different email and Telegram identities are not automatically merged. Never ask
 for passwords, cookies, API keys or verification codes in chat.
 
 Finish with one example: “Create karaoke from this MP3 with a snowy forest
-background and blue accents.” Use the local-upload tool for a selected local MP3
-when available; do not manufacture a public download URL.
+background and blue accents.” In ChatGPT, prefer `prepare_karaoke` with native
+host-provided file parameters. Use `create_local_upload` only when the environment
+can both read the selected local MP3 and send an outbound HTTPS PUT, such as Codex
+Desktop or CLI. Reading a ChatGPT attachment alone does not prove network access.
+Do not manufacture a public download URL or keep renewing tickets after an
+environment network denial; offer the supported upload-page fallback instead.
+After an upload timeout or lost response, always call `get_karaoke` with the
+issued ticket's `project_id` before declaring failure, renewing a ticket or
+creating another project. Resume an existing `awaiting_start` draft and its quote. An immediate
+`not_found` while the upload may still commit is inconclusive; briefly wait and
+recheck the same ID once. If still unknown, report receipt as unconfirmed,
+without an indefinite loop or a claim that the server is down from a timeout alone.
